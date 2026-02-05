@@ -1,0 +1,22 @@
+{
+    "target_url": "https://eplus.jp/sf/detail/2052790001",
+    "check_interval": 1,
+    "sale_type_filter": ["general"],
+    "ticket_count": 1,
+    "target_tickets": [
+        {
+            "id": "20260310",
+            "date": "2026-03-10",
+            "name": "“LIFE”2026 - Day 1",
+            "keywords": [],
+            "auto_reserve": true
+        },
+        {
+            "id": "20260311",
+            "date": "2026-03-11",
+            "name": "“LIFE”2026 - Day 2",
+            "keywords": [],
+            "auto_reserve": true
+        }
+    ]
+}
